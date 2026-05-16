@@ -6,6 +6,9 @@ body {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   margin: 0;
 }
+
+/* Header Section */
+
 header {
   background-color: #1f2937;
   color: #f9faf8;
@@ -30,6 +33,8 @@ header {
   text-decoration: none;
   color: #e5e7eb;
 }
+
+/* Hero Section */
 
 .hero {
   background-color: #1f2937;
@@ -62,6 +67,7 @@ header {
   border-radius: 8px;
   color: white;
   font-weight: 700;
+  cursor: pointer;
 }
 
 .hero-img {
@@ -74,6 +80,8 @@ header {
   width: 100%;
   height: 100%;
 }
+
+/* Information Section */
 
 .random-info-header {
   text-align: center;
@@ -100,4 +108,70 @@ header {
   border: 3px solid blue;
   border-radius: 12px;
   margin-bottom: 10px;
+}
+
+.card-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Quote Section */
+.quote {
+  background-color: #e5e7eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  line-height: 0.5;
+  padding: 80px 0 60px;
+}
+
+.quote p {
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 300;
+}
+
+.quote h3 {
+  text-align: right;
+}
+
+/* Call to action Section */
+.call-to-action {
+  width: 800px;
+  height: 120px;
+  margin: 20px auto;
+  display: flex;
+  align-items: center;
+  padding: 20px 40px;
+  gap: 120px;
+  background-color: #3882f6;
+  color: white;
+  border-radius: 8px;
+}
+
+.cta-text {
+  line-height: 1px;
+}
+
+.cta-btn {
+  padding: 8px 30px;
+  border-radius: 12px;
+  border: 2px solid #f9faf8;
+  background-color: transparent;
+  outline: none;
+  color: #f9faf8;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Footer Section */
+footer {
+  height: 80px;
+  text-align: center;
+  color: #f9faf8;
+  padding: 20px 0;
+  background-color: #1f2937;
 }
